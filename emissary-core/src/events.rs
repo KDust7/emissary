@@ -26,7 +26,10 @@ use futures::FutureExt;
 #[cfg(feature = "events")]
 use thingbuf::mpsc::{channel, Receiver, Sender};
 
-use alloc::{string::String, vec::Vec};
+use alloc::{
+    string::{String, ToString},
+    vec::Vec,
+};
 use core::{
     future::Future,
     pin::Pin,
